@@ -1,0 +1,59 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+}
+
+.caixa {
+    width: 700px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+}
+
+h1 {
+    font-size: 32px;
+    font-family: Georgia, serif;
+
+    text-align: center;
+}
+
+.italico {
+    font-style: italic;
+}
+
+.pequenas {
+    font-variant: small-caps;
+}
+
+.negrito {
+    font-weight: bold;
+}
+
+.espacado {
+    letter-spacing: 5px;
+}
+
+.linha {
+    line-height: 2;
+}
+
+.direita {
+    text-align: right;
+}
+
+.decorado {
+    text-decoration: underline;
+}
+
+.indentado {
+    text-indent: 50px;
+}
+
+.maiusculo {
+    text-transform: uppercase;
+}
+
+.palavras {
+    word-spacing: 15px;
+}
