@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Byte Burger</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Byte Burger — Registro de Pedidos</h1>
+    </header>
+
+    <main class="container">
+
+        <section class="formulario">
+            <h2>Novo pedido</h2>
+
+            <form id="form-pedido">
+
+                <div class="campo">
+                    <label for="nome">Nome do cliente</label>
+                    <input type="text" id="nome">
+                </div>
+
+                <div class="campo">
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone">
+                </div>
+
+                <div class="campo">
+                    <label for="lanche">Lanche</label>
+                    <select id="lanche">
+                        <option value="">Selecione...</option>
+                        <option value="X-Burger" data-preco="20">X-Burger</option>
+                        <option value="X-Salada" data-preco="23">X-Salada</option>
+                        <option value="X-Bacon" data-preco="26">X-Bacon</option>
+                        <option value="Veggie" data-preco="24">Veggie</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label>Tamanho</label>
+                    <div class="opcoes">
+                        <label><input type="radio" name="tamanho" value="P" data-preco="0"> P</label>
+                        <label><input type="radio" name="tamanho" value="M" data-preco="3"> M</label>
+                        <label><input type="radio" name="tamanho" value="G" data-preco="6"> G</label>
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label for="quantidade">Quantidade</label>
+                    <input type="number" id="quantidade" min="1" max="10" value="1">
+                </div>
+
+                <div class="campo">
+                    <label>Adicionais</label>
+                    <div class="opcoes adicionais">
+                        <label><input type="checkbox" name="adicional" value="Bacon" data-preco="4"> Bacon</label>
+                        <label><input type="checkbox" name="adicional" value="Queijo extra" data-preco="3"> Queijo extra</label>
+                        <label><input type="checkbox" name="adicional" value="Ovo" data-preco="2"> Ovo</label>
+                        <label><input type="checkbox" name="adicional" value="Cheddar" data-preco="4"> Cheddar</label>
+                        <label><input type="checkbox" name="adicional" value="Cebola caramelizada" data-preco="3"> Cebola caramelizada</label>
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label for="pimenta">Nível de pimenta</label>
+                    <div class="pimenta">
+                        <input type="range" id="pimenta" min="0" max="5" value="0">
+                        <span id="valor-pimenta">0</span>
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label>Entrega</label>
+                    <div class="opcoes">
+                        <label><input type="radio" name="entrega" value="Retirada no balcão"> Retirada no balcão</label>
+                        <label><input type="radio" name="entrega" value="Delivery"> Delivery</label>
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label for="horario">Horário</label>
+                    <input type="time" id="horario">
+                </div>
+
+                <div class="campo observacao">
+                    <label for="observacoes">Observações</label>
+                    <textarea id="observacoes"></textarea>
+                </div>
+
+                <div class="acoes">
+                    <div id="mensagens">Área de mensagens</div>
+
+                    <div class="botoes">
+                        <button type="submit">Adicionar pedido</button>
+                        <button type="reset">Limpar</button>
+                    </div>
+                </div>
+
+            </form>
+        </section>
+
+        <section class="pedidos">
+            <h2>Pedidos</h2>
+
+            <p id="contador">Nenhum pedido registrado</p>
+
+            <div id="lista-pedidos"></div>
+
+            <h3>Total geral: <span id="total-geral">R$ 0,00</span></h3>
+        </section>
+
+    </main>
+
+</body>
+</html>

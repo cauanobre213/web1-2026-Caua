@@ -1,0 +1,211 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: white;
+  margin: 20px auto;
+  max-width: 900px;
+  color: #222;
+  padding: 0 10px;
+}
+
+header {
+  background: #eeeeee;
+  border: 1px solid #555;
+  text-align: center;
+  padding: 12px;
+}
+
+header h1 {
+  font-size: 20px;
+  margin: 5px;
+}
+
+.container {
+  display: flex;
+  gap: 15px;
+  padding: 15px;
+  border: 1px solid #555;
+}
+
+.formulario, .pedidos {
+  width: 50%;
+  border: 1px solid #888;
+  padding: 12px;
+}
+
+h2 {
+  font-size: 18px;
+  margin: 0 0 12px;
+}
+
+.campo {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  gap: 8px;
+}
+
+.campo > label {
+  width: 32%;
+  font-size: 14px;
+}
+
+.campo > input,
+.campo > select {
+  width: 68%;
+  padding: 5px;
+}
+
+.opcoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.opcoes label {
+  white-space: nowrap;
+}
+
+.adicionais {
+  gap: 10px;
+}
+
+.pimenta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 68%;
+}
+
+.pimenta input {
+  width: 80%;
+}
+
+.pimenta span {
+  width: 20px;
+}
+
+.observacao {
+  align-items: flex-start;
+}
+
+.observacao textarea {
+  width: 68%;
+  height: 75px;
+  resize: vertical;
+}
+
+.acoes {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+#mensagens {
+  width: 35%;
+  min-height: 55px;
+  border: 1px dashed #e77b7b;
+  color: #d66b6b;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 5px;
+}
+
+.mensagem-erro {
+  color: red;
+}
+
+.botoes {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  padding: 7px 10px;
+  cursor: pointer;
+  background: #eeeeee;
+  border: 1px solid #888;
+}
+
+.pedidos {
+  display: flex;
+  flex-direction: column;
+}
+
+#contador {
+  font-size: 14px;
+  margin: 0 0 10px;
+}
+
+.card-pedido {
+  border: 1px solid #888;
+  border-radius: 9px;
+  background: #f4f4f4;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.card-pedido h3 {
+  font-size: 16px;
+  margin: 0 0 8px;
+}
+
+.card-pedido p {
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+.card-pedido ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding-left: 18px;
+  font-size: 13px;
+}
+
+.card-pedido .subtotal {
+  font-weight: bold;
+}
+
+.card-pedido button {
+  float: right;
+  margin-top: -32px;
+}
+
+.pedidos h3 {
+  margin-top: auto;
+  font-size: 16px;
+  padding-top: 20px;
+}
+
+.erro {
+  border: 2px solid red !important;
+  background: #fff0f0;
+}
+
+@media (max-width: 700px) {
+  .container {
+      flex-direction: column;
+  }
+
+  .formulario, .pedidos {
+      width: 100%;
+  }
+
+  .campo > label {
+      width: 35%;
+  }
+
+  .acoes {
+      flex-wrap: wrap;
+  }
+}
